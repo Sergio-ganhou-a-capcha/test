@@ -1,0 +1,156 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background-color: #121212;
+  color: #e0e0e0;
+  margin: 0;
+  user-select: none;
+}
+
+#menu, #fimDeJogo {
+  margin-top: 50px;
+}
+
+.botoes button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  background-color: #1f1f1f;
+  color: #e0e0e0;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  transition: background-color 0.3s ease;
+}
+.botoes button:hover {
+  background-color: #2a7ae2;
+  color: #fff;
+}
+
+#nickname {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background-color: #222;
+  color: #eee;
+  width: 200px;
+  margin-bottom: 15px;
+}
+
+#tabuleiro {
+  width: 500px;
+  height: 500px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  gap: 2px;
+  background-color: #1e1e1e;
+  border: 2px solid #444;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #2a7ae2aa;
+}
+
+#tabuleiro .celula {
+  width: 100%;
+  height: 100%;
+  background-color: #222;
+  border-radius: 4px;
+  border: 1px solid #333;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+#tabuleiro .celula.preenchido {
+  box-shadow: inset 0 0 6px #1a5bcc;
+}
+
+.sombra {
+  background-color: rgba(42, 122, 226, 0.5) !important;
+  box-shadow: 0 0 8px 2px rgba(42, 122, 226, 0.7);
+  border-color: #1a5bcc !important;
+}
+
+#pecas {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 40px;
+  user-select: none;
+}
+
+.peca {
+  cursor: grab;
+  margin: 10px;
+  display: grid;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(42, 122, 226, 0.4);
+  transition: box-shadow 0.3s ease;
+  background-color: #1e1e1e;
+  padding: 6px;
+}
+
+.peca:active {
+  cursor: grabbing;
+  box-shadow: 0 6px 15px rgba(42, 122, 226, 0.7);
+}
+
+.quadrado {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  border: 1px solid;
+}
+
+/* Animação de desaparecimento */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+.fade-out {
+  animation: fadeOut 0.4s ease forwards;
+}
+
+.oculto {
+  display: none;
+}
+
+#scoreboard {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #ddd;
+}
+
+#info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 500px;
+  margin: 0 auto 15px auto;
+}
+
+button {
+  outline: none;
+  user-select: none;
+}
+
+/* Scrollbar escura */
+body::-webkit-scrollbar {
+  width: 8px;
+}
+body::-webkit-scrollbar-track {
+  background: #222;
+}
+body::-webkit-scrollbar-thumb {
+  background-color: #2a7ae2;
+  border-radius: 4px;
+}

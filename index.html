@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BlockBuster Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Painel de Entrada -->
+  <div id="menu">
+    <h1>BlockBuster Puzzle</h1>
+    <input type="text" id="nickname" placeholder="Digite seu nickname" autocomplete="off" />
+    <div class="botoes">
+      <button onclick="verScoreboard()">Ver Scoreboard</button>
+      <button onclick="iniciarJogo()">Iniciar Jogo</button>
+    </div>
+    <div id="scoreboard" class="oculto"></div>
+  </div>
+
+  <!-- Jogo -->
+  <div id="jogo" class="oculto">
+    <div id="info">
+      <h2 id="pontuacao">Pontuação: 0</h2>
+      <button onclick="voltarMenu()">Voltar ao Menu</button>
+    </div>
+    <div id="tabuleiro"></div>
+    <div id="pecas"></div>
+  </div>
+
+  <!-- Fim de Jogo -->
+  <div id="fimDeJogo" class="oculto">
+    <h2>Fim de Jogo!</h2>
+    <p id="pontuacaoFinal"></p>
+    <button onclick="voltarMenu()">Voltar ao Menu</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
